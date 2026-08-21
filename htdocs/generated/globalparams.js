@@ -3,7 +3,7 @@
  static get globals(){ 
  return {
   "ProjectName": "Logo",
-  "MainIP": "192.168.3.58",
+  "MainIP": "10.0.0.1",
   "WebPort": 80,
   "Language": "ru",
   "UpdateInterval": 100,
@@ -13,7 +13,7 @@
   "LogLevel": 3,
   "ControlCAD": false,
   "SaveEncodingCsv": "utf-8",
-  "SaveStatePlace": "В HMI клиенте",
+  "SaveStatePlace": "client",
   "FlashInterval": 1000,
   "BlockDisabledControls": true,
   "DisabledControlsTooltip": null,
@@ -22,15 +22,21 @@
   "DisplayItemNamesInMessages": true,
   "DisableOSAccessWhileLogin": false,
   "ManuallyEnteringLogin": false,
+  "EnableMultipleRolesPerUser": true,
+  "ShiftBasedAccessControl": false,
   "TrendRenderingType": "svg",
   "PlayAudioFromMainMonitorOnly": false,
   "NormalizeGeometry": true,
-  "BimServers": "null",
+  "BimServers": null,
   "ScreensOptions": "{\"40180\":{\"Index\":0,\"DisableScale\":true,\"DialogFontName\":\"Arial\",\"DialogFontSize\":12,\"DialogHeaderSize\":20,\"DialogBorderRadius\":0,\"ToolTipSettings\":{\"Italic\":\"False\",\"Bold\":\"False\",\"Underline\":\"False\",\"TextColor\":\"#000000\",\"FontName\":\"Tahoma\",\"FontSize\":\"12\",\"BackgroundFill\":\"rgb(255,250,205)\",\"Transparency\":\"100\",\"CornerRadius\":\"0\",\"BorderThickness\":\"1\",\"BorderColor\":\"rgb(170,170,168)\"},\"ScreenCheckingOptions\":{\"ScreenChecking\":0,\"ScreenWidth\":1920,\"ScreenHeight\":1080,\"CheckScreenOrientation\":false,\"ScreenOrientation\":0,\"CheckTouchScreen\":false}}}",
   "DefaultScreenId": 40180,
+  "SecurityRootId": 5,
   "BrowserLog": true,
   "Options": null,
   "UserColors": {},
-  "UseScreenInfo": false
+  "UseScreenInfo": false,
+  "EnableInputValueResetDelay": false,
+  "InputValueResetDelay": 3000,
+  "UserSwitchOnInactivityTimeout": null
 }; }
 }

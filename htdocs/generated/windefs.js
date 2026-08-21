@@ -16,6 +16,7 @@ this.winDef={
 'typeid':'40180',
 'elname':'Шаблон экрана 1',
 'objectid':'40169',
+'accessInNavigation':'1',
 'width':"1920",
 'height':"1080",
 'bordercolor':"rgb(128,128,128)",
@@ -37,6 +38,7 @@ this.winDef={
 'typeid':'40484',
 'elname':'Окно 1',
 'objectid':'40475',
+'accessInNavigation':'0',
 'width':"1920",
 'height':"1080",
 'borderthickness':"0",
@@ -55,6 +57,9 @@ this.winMap={
   "40475": {
     "Окно 1": "40484"
   }
+}
+this.screenMap={
+  "40180": "40484"
 }
 }
 }

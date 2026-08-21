@@ -2,8 +2,15 @@
  export class DataTypes { 
  static get dataTypes() { 
  return {
-  "ARRAY[*] OF Stabur_Modbus_VarsStruct": {
-    "TypeOfElementsName": "Stabur_Modbus_VarsStruct",
+  "ARRAY[*] OF Stabur_Modbus_RTU_VarsStruct": {
+    "TypeOfElementsName": "Stabur_Modbus_RTU_VarsStruct",
+    "Subranges": [
+      0
+    ],
+    "DataType": "ArrayType"
+  },
+  "ARRAY[*] OF Stabur_System_VarsStruct": {
+    "TypeOfElementsName": "Stabur_System_VarsStruct",
     "Subranges": [
       0
     ],
@@ -137,6 +144,21 @@
       "FontUnderlined": "BOOL"
     },
     "DataType": "StructureType"
+  },
+  "HMI.ShadowType": {
+    "Values": [
+      "По_контуру",
+      "По_границе_элемента"
+    ],
+    "DisplayValues": [
+      "По контуру",
+      "По границе элемента"
+    ],
+    "Indexes": [
+      0,
+      1
+    ],
+    "DataType": "EnumeratedType"
   },
   "HMI.SizeToContentType": {
     "Values": [
@@ -336,14 +358,29 @@
     ],
     "DataType": "EnumeratedType"
   },
-  "Stabur_Modbus_VarsStruct": {
+  "Stabur_Modbus_RTU_VarsStruct": {
     "Fields": {
       "Name": "STRING",
       "ReadId": "LINT",
       "ReadPath": "STRING",
       "WriteId": "LINT",
       "WriteGlobalId": "LINT",
-      "WritePath": "STRING"
+      "WritePath": "STRING",
+      "CommandCONId": "LINT",
+      "StatusForCONId": "LINT"
+    },
+    "DataType": "StructureType"
+  },
+  "Stabur_System_VarsStruct": {
+    "Fields": {
+      "Name": "STRING",
+      "ReadId": "LINT",
+      "ReadPath": "STRING",
+      "WriteId": "LINT",
+      "WriteGlobalId": "LINT",
+      "WritePath": "STRING",
+      "CommandCONId": "LINT",
+      "StatusForCONId": "LINT"
     },
     "DataType": "StructureType"
   },

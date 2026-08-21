@@ -691,3 +691,14 @@ iframe {
   padding: 5px 8px;
   cursor: pointer;
 }
+
+.popup-items li.expandable {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.popup-items li.expandable::after {
+  content: url(expand-icon.svg);
+}
